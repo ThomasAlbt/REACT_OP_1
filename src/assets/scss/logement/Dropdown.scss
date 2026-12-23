@@ -1,0 +1,46 @@
+.dropdown {
+  overflow: hidden;
+  border-radius: 0.35rem;
+}
+
+.dropdown-title {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: #ff6060;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+}
+
+.dropdown-arrow {
+  transform: rotate(180deg);
+  font-size: 1.5rem;
+  line-height: 0.75;
+  transition: transform 150ms ease;
+}
+
+.dropdown-arrow.is-open {
+  transform: rotate(0);
+}
+
+.dropdown-content {
+  padding: 1rem;
+  background: #f6f6f6;
+
+  p,
+  ul {
+    margin: 0;
+  }
+
+  ul {
+    padding: 0;
+    list-style: none;
+  }
+}

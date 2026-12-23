@@ -1,4 +1,4 @@
-import './App.scss';
+import './assets/scss/App.scss';
 
 import { Route, Routes } from 'react-router';
 import HomePage from './pages/Home.jsx';
@@ -12,7 +12,7 @@ function App() {
     <Routes>
       <Route>
         <Route index element={<HomePage />} />
-        <Route path="Logement" element={<LogementPage />} />
+        <Route path="Logement/:id" element={<LogementPage />} />
         <Route path="404" element={<NotFound />} />
         <Route path="About" element={<LearnMore />} />
       </Route>

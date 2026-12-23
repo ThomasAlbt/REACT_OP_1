@@ -1,0 +1,64 @@
+.logement-page {
+  padding-bottom: 0.5rem;
+}
+
+.logement-loading,
+.logement-error {
+  min-height: 15rem;
+  padding-top: 2rem;
+}
+
+.logement-error {
+  color: #ff6060;
+}
+
+.logement-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 1.25rem;
+}
+
+.logement-info {
+  h1 {
+    margin: 0;
+    color: #ff6060;
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    font-weight: 500;
+  }
+}
+
+.logement-location {
+  margin: 0.35rem 0 0;
+}
+
+.logement-host {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.logement-dropdowns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .logement-details {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .logement-host {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+  }
+
+  .logement-dropdowns {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

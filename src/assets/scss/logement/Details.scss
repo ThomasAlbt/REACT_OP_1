@@ -1,0 +1,52 @@
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag {
+  min-width: 6rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.625rem;
+  background: #ff6060;
+  color: white;
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.profil {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.profil-name {
+  max-width: 6rem;
+  margin: 0;
+  color: #ff6060;
+  text-align: right;
+}
+
+.profil-picture {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.stars {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.star {
+  color: #e3e3e3;
+  font-size: 1.5rem;
+}
+
+.star.is-active {
+  color: #ff6060;
+}
